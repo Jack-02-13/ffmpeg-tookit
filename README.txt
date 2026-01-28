@@ -1,4 +1,8 @@
-FFmpeg Toolkit v1.0.0 (Windows 10/11) - ????? / ?????
+## Download
+Get the Windows binary from the **Releases** page.
+
+
+FFmpeg Toolkit v1.0.0 (Windows 10/11) 
 ﻿FFmpeg Toolkit (Windows 10/11) - 小白也能用 / 可離線使用
 
 資料夾結構
@@ -84,3 +88,4 @@ Q5. PowerShell 出現「找不到 run.bat」
 - loop：交疊 0.1 秒，視覺自然
 - compress：檔案變小
 - shorts：輸出 1080x1920 直式影片
+
